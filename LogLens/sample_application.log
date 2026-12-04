@@ -1,0 +1,11 @@
+2026-12-04 09:00:01 - api - INFO - Server started on port 8000
+2026-12-04 09:01:12 - auth - INFO - User login successful
+2026-12-04 09:02:03 - database - WARNING - Database response time is high
+2026-12-04 09:03:18 - payment - ERROR - Payment gateway connection timeout
+2026-12-04 09:04:22 - api - INFO - GET /health returned 200
+2026-12-04 09:05:31 - database - CRITICAL - Database connection pool exhausted
+2026-12-04 09:06:05 - auth - WARNING - Multiple failed login attempts
+2026-12-04 09:07:44 - payment - ERROR - Transaction failed for order 1042
+2026-12-04 09:08:10 - worker - DEBUG - Retry queue checked
+2026-12-04 09:09:00 - api - INFO - Request completed in 120ms
+Unstructured legacy log entry: worker restarted

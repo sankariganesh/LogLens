@@ -151,4 +151,5 @@ Other lines are retained as `UNPARSED` so no source line is silently discarded.
 
 ## License
 
-This project is provided for educational and portfolio use. Add a license file if you plan to distribute it publicly.
+This project is licensed under the MIT License.  
+See the [LICENSE](LICENSE) file for details.

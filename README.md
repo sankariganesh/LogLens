@@ -40,6 +40,8 @@ LogLens is a Python web application for uploading, parsing, exploring and summar
 
 ```text
 LogLens/
+├── .devcontainer/
+│   └── devcontainer.json
 ├── app/
 │   ├── __init__.py
 │   ├── main.py
@@ -55,6 +57,7 @@ LogLens/
 │   ├── overview.png
 │   ├── log_explorer.png
 │   └── analysis_history.png
+├── LICENSE
 ├── sample_application.log
 ├── requirements.txt
 ├── .gitignore

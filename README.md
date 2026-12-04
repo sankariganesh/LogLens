@@ -22,6 +22,20 @@ LogLens is a Python web application for uploading, parsing, exploring and summar
 - Plotly
 - SQLite (Python standard library)
 
+## Application Screenshots
+
+### 1. Overview Dashboard
+
+![LogLens Overview](screenshots/overview.png)
+
+### 2. Log Explorer
+
+![LogLens Log Explorer](screenshots/log_explorer.png)
+
+### 3. Analysis History
+
+![LogLens Analysis History](screenshots/analysis_history.png)
+
 ## Project structure
 
 ```text
@@ -37,6 +51,10 @@ LogLens/
 │   └── .gitkeep
 ├── logs/
 │   └── .gitkeep
+├── screenshots/
+│   ├── overview.png
+│   ├── log_explorer.png
+│   └── analysis_history.png
 ├── sample_application.log
 ├── requirements.txt
 ├── .gitignore
